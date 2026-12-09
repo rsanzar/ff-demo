@@ -26,5 +26,5 @@ http.serve({ port: 3000 }, (url, method, body) => {
         });
       }
 
-      return new Response("ff-demo running webhook", { status: 200 });
+      return new Response("ff-demo running webhook v2", { status: 200 });
     });
